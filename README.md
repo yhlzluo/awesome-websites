@@ -598,6 +598,8 @@ Most of the websites are just for fun and some are very useful for specific purp
 * [https://www.visualcv.com](https://www.visualcv.com/) : The #1 resume & CV builder, trusted by 3 million people to land their dream job.
 * [https://vintagephotoprompt.com](https://vintagephotoprompt.com/) : Free gallery of 1980s-style AI photo prompts with example images. Copy one into ChatGPT or Gemini to turn your photo into a retro yearbook, prom or mall portrait. No signup. :camera:
 
+* [https://ventnow.top](https://ventnow.top/) : Free zero-signup virtual rage room in the browser with 50 tactile physics smash and fidget toys (Pop It, bubble wrap, paper rip, printer smash, mirror shatter, hydraulic press).
+
 ## W :
 * [http://weavesilk.com](http://weavesilk.com/) : Totally mind blowing. Create dreamy works of art with your mouse. Have fun! :curly_loop:
 * [https://withresumeai.com](https://withresumeai.com/) : Free ATS checker + AI resume builder; live candidate leaderboard (paid placement/visibility, not pay-for-score).
